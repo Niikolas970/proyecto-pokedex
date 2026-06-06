@@ -1,0 +1,56 @@
+h1{
+    text-align: center;
+}
+.pokedex{
+    display: flex;
+    background-color: red;
+    border-radius: 20px;
+    width: 800px;
+    height: 500px;
+    margin: 0 auto;
+}
+.columna-izquierda{
+    background-color: aqua;
+    width: 50%;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+}
+.controles{
+    display: grid;
+    grid-template-columns: 40px 40px 40px;
+}
+.columna-derecha{
+    background-color: blue;
+    width: 40%;
+    height: 80%;
+    border-radius: 20%;
+    margin: 5% auto;
+    overflow: hidden;
+    text-align: center;
+    color: white;
+}
+#imagenPoke{
+    margin: 0 auto;
+    height: 250px;
+    width: 250px;
+}
+#izquierda, #derecha, #arriba, #abajo {
+    width: 40px;
+    height: 40px;
+}
+#centro{
+    grid-column: 2; grid-row: 2;
+}
+#izquierda{
+    grid-column: 1; grid-row: 2;
+}
+#derecha{
+    grid-column: 3; grid-row: 2;
+}
+#arriba{
+    grid-column: 2; grid-row: 1;
+}
+#abajo{
+    grid-column: 2; grid-row: 3;
+}
