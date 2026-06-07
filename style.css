@@ -1,78 +1,128 @@
-h1{
-    text-align: center;
-}
 .pokedex{
     display: flex;
-    background-color: red;
+    background-color: #CC0000;
     border-radius: 20px;
-    width: 800px;
-    height: 500px;
-    margin: 0 auto;
+    width: 900px;
 }
-.columna-izquierda{
-    background-color: aqua;
-    width: 50%;
-    overflow: hidden;
+.panel-izquierdo{
+    background-color: #CC0000;
     display: flex;
     flex-direction: column;
+    width: 50%;
+}
+.top-izquierdo{
+    display: flex;
+    padding-top: 20px;
+}
+
+.btn-azul{
+    border-radius: 50%;
+    background-color: #0066CC;
+    height: 80px;
+    width: 80px;
+    margin: 10px;
+}
+.bolitas{
+    display: flex;
+    gap: 8px;
+    align-items: center;
+}
+.bolita-amarilla , .bolita-roja, .bolita-verde{
+    border-radius: 50%;
+    width: 15px;
+    height: 15px;
+}
+    .bolita-roja {background-color: red; border:2px solid darkred;}
+    .bolita-amarilla {background-color: yellow; border: 2px solid darkred;}
+    .bolita-verde{background-color: green; border: 2px solid darkred;}
+.pantalla {
+    background-color: #c8d8a0;
+    border-radius: 20px;
+    width: auto;
+    height: 200px;
+    margin: 10px;
+    display: flex;
     align-items: center;
     justify-content: center;
 }
-.controles{
+.cruceta{
     display: grid;
     grid-template-columns: 40px 40px 40px;
 }
-.columna-derecha{
-    background-color: blue;
-    width: 40%;
-    height: 80%;
-    border-radius: 20%;
-    margin: 5% auto;
-    overflow: hidden;
-    text-align: center;
+#arriba { grid-column: 2; grid-row: 1; }
+#izquierda { grid-column: 1; grid-row: 2; }
+#centro { grid-column: 2; grid-row: 2; }
+#derecha { grid-column: 3; grid-row: 2; }
+#abajo { grid-column: 2; grid-row: 3; }
+
+.panel-derecho{
+    background-color: #CC0000;
+    display: flex;
+    flex-direction: column;
+    width: 50%;
+}
+.pantalla-descripcion{
+    background-color: #1a1a1a;
+    border-radius: 10px;
+    margin: 15px;
     color: white;
+    padding: 10px;
+}
+.stats{
+    display: flex;
+    flex-direction: column;
+    color: white;
+    margin: 10px;
 }
 #imagenPoke{
-    margin: 0 auto;
-    height: 250px;
-    width: 250px;
+    height: 150px;
+    width: 150px;
 }
-#izquierda, #derecha, #arriba, #abajo {
-    width: 40px;
-    height: 40px;
+#nombres{
+    font-weight: bold;
+    font-size: 16px;
+    color: #333;
 }
-#centro{
-    grid-column: 2; grid-row: 2;
+.controles-inferiores{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin: 10px;
 }
-#izquierda{
-    grid-column: 1; grid-row: 2;
-}
-#derecha{
-    grid-column: 3; grid-row: 2;
-}
-#arriba{
-    grid-column: 2; grid-row: 1;
-}
-#abajo{
-    grid-column: 2; grid-row: 3;
-}
-#nombres, #estadistica,#peso,#altura{
+.linea{
     display: block;
-}
-.switch {
-    position: relative;
-    display: inline-block;
-    width: 60px;
-    height: 30px;
+    background-color: darkred;
+    height: 4px;
+    width: 40px;
 }
 
-.switch input {
+.btn-rojo{
+    background-color: #CC0000;
+    border: 3px solid darkred;
+    border-radius: 5px;
+    height: 15px;
+    width: 60px;
+}
+
+.btn-verde{
+    background-color: #2d8a2d ;
+    border: 3px solid darkred;
+    border-radius: 5px;
+    height: 15px;
+    width: 60px;
+}
+.switch{
+    width: 50px;
+    height: 25px;
+    position: relative;
+    display: inline-block;
+}
+.switch input{
     opacity: 0;
     width: 0;
     height: 0;
 }
-
-.slider {
+.slider{
     position: absolute;
     cursor: pointer;
     top: 0; left: 0; right: 0; bottom: 0;
@@ -80,23 +130,20 @@ h1{
     border-radius: 30px;
     transition: 0.4s;
 }
-
-.slider::before {
+.slider::before{
     position: absolute;
     content: "";
-    height: 22px;
-    width: 22px;
+    height: 18px;
+    width: 18px;
     left: 4px;
-    bottom: 4px;
+    bottom: 3px;
     background-color: white;
     border-radius: 50%;
     transition: 0.4s;
 }
-
-input:checked + .slider {
+input:checked + .slider{
     background-color: gold;
 }
-
-input:checked + .slider::before {
-    transform: translateX(30px);
+input:checked + .slider::before{
+    transform: translateX(25px);
 }
