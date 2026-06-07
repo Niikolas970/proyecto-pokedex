@@ -7,17 +7,33 @@
     <link rel="stylesheet" href="style.css"><link href="https://googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
 </head>
 <body>
-    <h1>Bienvenido a tu Pokédex, ¡Atrapalos a todos!</h1>
     <div class="pokedex">
-        <div class="columna-izquierda">
-            <img id="imagenPoke" src="esperando-imagen" alt="imagenDePokemon">
-            <span id="numPoke">Numero de pokedex</span>
-            <span id="descripcion">Descripcion</span>
-            <label class="switch"">
-                <input type="checkbox" id="botonShiny">
-                <span class="slider"></span>
-            </label>
-            <div class="controles">
+        <div class="panel-izquierdo">
+            <div class="top-izquierdo">
+                <button class="btn-azul"></button>
+                <div class="bolitas">
+                    <span class="bolita-roja"></span>
+                    <span class="bolita-amarilla"></span>
+                    <span class="bolita-verde"></span>
+                </div>
+            </div>
+            <div class="pantalla">
+                <span id="nombres"></span>
+                <img id="imagenPoke" src="" alt="nombre-pokemon">
+            </div>
+            <div class="controles-inferiores">
+                <label class="switch">
+                    <input type="checkbox" name="cambioShiny" id="botonShiny">
+                    <span class="slider"></span>
+                </label>
+                <span class="linea"></span>
+                <span class="linea"></span>
+                <span class="linea"></span>
+                <span class="linea"></span>
+                <button class="btn-rojo"></button>
+                <button class="btn-verde"></button>
+            </div>
+            <div class="cruceta">
                 <button id="izquierda">◀</button>
                 <button id="derecha">▶</button>
                 <button id="arriba">▲</button>
@@ -25,13 +41,17 @@
                 <button id="centro">O</button>
             </div>
         </div>
-        <div class="columna-derecha">
-            <span id="nombres">Nombres</span>
-            <span id="estadistica">Estadisticas</span>
-            <span id="peso">peso</span>
-            <span id="altura">Altura</span>
+        <div class="panel-derecho">
+            <div class="pantalla-descripcion">
+                <span id="descripcion"></span>
+            </div>
+            <div class="stats">
+                <span id="peso"></span>
+                <span id="altura"></span>
+                <span id="estadistica"></span>
+                <span id="numPoke"></span>
+            </div>
         </div>
     </div>
 </body>
-<script src="script.js"></script>
 </html>
