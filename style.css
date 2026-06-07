@@ -41,7 +41,6 @@
     .bolita-verde{background-color: green; border: 2px solid darkred;}
 .pantalla {
     background-color: #c8d8a0;
-    border-radius: 20px;
     width: auto;
     height: 200px;
     margin: 10px;
@@ -50,6 +49,8 @@
     justify-content: center;
     flex-direction: column;
     box-shadow: inset 0px 3px 8px rgba(0,0,0,0.3);
+    padding: 15px;
+    border-radius: 10px 10px 10px 0px;
 }
 .cruceta{
     display: grid;
@@ -179,4 +180,14 @@ body{
     align-items: center;
     justify-content: center;
     text-align: center;
+}
+.pantalla-interior {
+    background-color: #c8d8a0;
+    border: 4px solid #333;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100%;
+    width: 100%;
 }
