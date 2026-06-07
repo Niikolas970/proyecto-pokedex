@@ -44,10 +44,12 @@
     display: flex;
     align-items: center;
     justify-content: center;
+    flex-direction: column;
 }
 .cruceta{
     display: grid;
     grid-template-columns: 40px 40px 40px;
+    margin: 10px auto;
 }
 #arriba { grid-column: 2; grid-row: 1; }
 #izquierda { grid-column: 1; grid-row: 2; }
@@ -146,4 +148,17 @@ input:checked + .slider{
 }
 input:checked + .slider::before{
     transform: translateX(25px);
+}
+
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-color: #1a1a1a;
+}
+#numPoke{
+    color: white;
+    font-size: 20px;
+    margin: 10px;
 }
