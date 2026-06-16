@@ -1,11 +1,14 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Pokedex</title>
-    <link rel="stylesheet" href="style.css"><link href="https://googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
 </head>
+
 <body>
     <div class="pokedex">
         <div class="panel-izquierdo">
@@ -19,8 +22,8 @@
             </div>
             <div class="pantalla">
                 <div class="pantalla-interior">
-                 <span id="nombres"></span>
-                <img id="imagenPoke" src="" alt="nombre-pokemon">
+                    <span id="nombres"></span>
+                    <img id="imagenPoke" src="" alt="nombre-pokemon">
                 </div>
             </div>
             <div class="controles-inferiores">
@@ -28,10 +31,14 @@
                     <input type="checkbox" name="cambioShiny" id="botonShiny">
                     <span class="slider"></span>
                 </label>
-                <span class="linea"></span>
-                <span class="linea"></span>
-                <span class="linea"></span>
-                <span class="linea"></span>
+                <div class="altavoz">
+                    <span class="linea"></span>
+                    <span class="linea"></span>
+                    <span class="linea"></span>
+                    <span class="linea"></span>
+                </div>
+            </div>
+            <div class="botones-horizontales">
                 <button class="btn-rojo"></button>
                 <button class="btn-verde"></button>
             </div>
@@ -58,4 +65,5 @@
     </div>
     <script src="script.js"></script>
 </body>
+
 </html>

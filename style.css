@@ -97,15 +97,18 @@
 }
 .controles-inferiores{
     display: flex;
-    align-items: center;
+    align-items: flex-start;
     gap: 10px;
     margin: 10px;
+    flex-direction: row;
+    width: 100%;
 }
 .linea{
     display: block;
     background-color: darkred;
     height: 4px;
-    width: 40px;
+    width: 50%;
+    margin-bottom: 4px;
 }
 
 .btn-rojo{
@@ -190,4 +193,18 @@ body{
     justify-content: center;
     height: 100%;
     width: 100%;
+}
+.altavoz{
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    flex: 1;
+    padding-left: 250px;
+}
+.botones-horizontales {
+    display: flex;
+    gap: 10px;
+    margin: 10px;
+    align-items: center;
+    justify-content: center;
 }
