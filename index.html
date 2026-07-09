@@ -1,34 +1,106 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Pokedex</title>
-    <link rel="stylesheet" href="style.css"><link href="https://googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+    <title>Pokédex | Buscador de Pokémon</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
 </head>
+
 <body>
-    <h1>Bienvenido a tu Pokédex, ¡Atrapalos a todos!</h1>
-    <div class="pokedex">
-        <div class="columna-izquierda">
-            <h2>Bienvenidos a la Pokédex</h2>
-            <img id="imagenPoke" src="esperando-imagen" alt="imagenDePokemon">
-            <span id="numPoke">Numero de pokedex</span>
-            <span id="descripcion">Descripcion</span>
-            <div class="controles">
-                <button id="izquierda">◀</button>
-                <button id="derecha">▶</button>
-                <button id="arriba">▲</button>
-                <button id="abajo">▼</button>
-                <button id="centro">O</button>
+
+    <main class="pokedex-card" id="pokedexCard">
+
+        <!-- Encabezado: buscador + número -->
+        <header class="card-header">
+            <form class="search-form" id="searchForm">
+                <svg class="search-icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <circle cx="11" cy="11" r="7" stroke="currentColor" stroke-width="2" />
+                    <line x1="16.5" y1="16.5" x2="21" y2="21" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+                </svg>
+                <input type="text" id="searchInput" placeholder="Buscar por nombre o número..." autocomplete="off">
+            </form>
+            <span class="poke-number" id="pokeNumber">#001</span>
+        </header>
+
+        <!-- Escenario principal: sprite + navegación + tipos -->
+        <section class="stage">
+            <button class="nav-arrow nav-arrow--prev" id="prevBtn" aria-label="Pokémon anterior">
+                <svg viewBox="0 0 24 24" fill="none"><path d="M15 5l-7 7 7 7" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" /></svg>
+            </button>
+
+            <div class="stage-center">
+                <div class="glow" id="glow"></div>
+
+                <div class="loader" id="loader">
+                    <div class="loader-ball"></div>
+                    <p>Cargando Pokémon...</p>
+                </div>
+
+                <div class="not-found" id="notFound">
+                    <p>😕</p>
+                    <p>No encontramos ese Pokémon</p>
+                    <span>Prueba con otro nombre o número</span>
+                </div>
+
+                <img id="pokemonImage" class="pokemon-image" src="" alt="">
+
+                <div class="shiny-toggle">
+                    <label class="switch">
+                        <input type="checkbox" id="shinyToggle">
+                        <span class="slider"></span>
+                    </label>
+                    <span>Shiny ✨</span>
+                </div>
+
+                <button class="sound-btn" id="soundBtn" title="Escuchar sonido" aria-label="Escuchar sonido del Pokémon">
+                    🔊 Escuchar sonido
+                </button>
             </div>
+
+            <button class="nav-arrow nav-arrow--next" id="nextBtn" aria-label="Pokémon siguiente">
+                <svg viewBox="0 0 24 24" fill="none"><path d="M9 5l7 7-7 7" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" /></svg>
+            </button>
+        </section>
+
+        <div class="content" id="pokemonContent">
+
+            <!-- Nombre y tipos -->
+            <div class="name-row">
+                <h1 class="poke-name" id="pokeName">Bulbasaur</h1>
+                <div class="type-badges" id="typeBadges"></div>
+            </div>
+
+            <!-- Descripción -->
+            <p class="description" id="description"></p>
+
+            <!-- Datos físicos y habilidades -->
+            <div class="info-grid">
+                <div class="info-box">
+                    <span class="info-label">Peso</span>
+                    <span class="info-value" id="weight">--</span>
+                </div>
+                <div class="info-box">
+                    <span class="info-label">Altura</span>
+                    <span class="info-value" id="height">--</span>
+                </div>
+                <div class="info-box info-box--wide">
+                    <span class="info-label">Habilidades</span>
+                    <div class="abilities" id="abilities"></div>
+                </div>
+            </div>
+
+            <!-- Estadísticas -->
+            <div class="stats" id="stats"></div>
+
         </div>
-        <div class="columna-derecha">
-            <span id="nombres">Nombres</span>
-            <span id="estadistica">Estadisticas</span>
-            <span id="peso">peso</span>
-            <span id="altura">Altura</span>
-        </div>
-    </div>
+    </main>
+
+    <script src="script.js"></script>
 </body>
-<script src="script.js"></script>
+
 </html>
